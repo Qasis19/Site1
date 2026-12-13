@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Градієнт</title>
+    <style>
+        p {
+            font-size: 1in;
+            color: white;
+            background: linear-gradient(to left, blue, indigo, aqua, lightblue, purple, lime);
+            text-align: center;
+        }
+        div {
+            width: 300px;
+            height: 300px;
+            margin: 20px;
+            float: left;
+        }
+    </style>
+</head>
+<body>
+    <p>Ми вивчаємо градієнти</p>
+
+    <div style="background: linear-gradient(yellow, blue);"></div>
+    <div style="background: linear-gradient(to left, yellow, blue);"></div>
+    <div style="background: linear-gradient(45deg, yellow, blue);"></div>
+    <div style="background: linear-gradient(225deg, yellow, blue);"></div>
+    <div style="background: linear-gradient(225deg, yellow 30%, blue 70%);"></div>
+    <div style="background: linear-gradient(225deg, yellow 50%, blue 50%);"></div>
+    <div style="background: linear-gradient(0deg, darkred, darkblue, yellow, green); width: 450px;"></div>
+    <div style="background: radial-gradient(yellow, blue); border-radius: 25%;"></div>
+    <div style="background: radial-gradient(yellow 30%, blue 70%); border-radius: 50%;"></div>
+    <div style="background: radial-gradient(circle at 25% 25%, yellow 30%, blue);"></div>
+    <div style="background: radial-gradient(circle at 50% 100%, yellow 30%, blue);"></div>
+</body>
+</html>

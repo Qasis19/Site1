@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images</title>
+    <style>
+        body {
+            background-image: url("https://usagif.com/wp-content/uploads/gify/excited-dancing-banana-usagif.gif");
+            background-size: 200px;
+            background-repeat: no-repeat;
+            background-position: 100% 100%;
+            background-attachment: fixed;
+        }
+
+        p {
+            font-size: 0.8in;
+            color: purple;
+            background-image: url("https://images.template.net/551106/Gradient-Background-edit-online.webp");
+            background-size: cover;
+        }
+
+        div {
+            height: 400px;
+            width: 400px;
+            margin: 30px;
+        }
+
+        #d1 {
+            background-image: url("https://moyaribka.com.ua/wp-content/uploads/2023/06/1628433284_92-p-popugai-riba-zhivaya-foto-100-e1761292716676.jpg");
+            background-size: cover;
+            border: 30px blue groove;
+        }
+
+        #d2 {
+            border: 30px solid;
+            border-image: linear-gradient(45deg, green, aqua) 30;
+        }
+
+        img {
+            display: block;
+            margin: 50px;
+        }
+
+        #img1 {
+            width: 40%;
+            border-radius: 50%;
+            box-shadow: 0 0 50px aqua;
+        }
+
+        #img2 {
+            width: 50%;
+            border: 30px solid;
+            border-image: repeating-linear-gradient(30deg, #4d9f0c, #9198e5, #4d9f0c 20px) 60;
+            box-shadow:
+                blue 0 0 0 2px inset,
+                rgb(255, 255, 255) 10px -10px 0 -3px,
+                rgb(31, 193, 27) 10px -10px,
+                rgb(255, 255, 255) 20px -20px 0 -3px,
+                rgb(255, 217, 19) 20px -20px,
+                rgb(255, 255, 255) 30px -30px 0 -3px,
+                rgb(255, 156, 85) 30px -30px,
+                rgb(255, 255, 255) 40px -40px 0 -3px,
+                rgb(255, 85, 85) 40px -40px;
+        }
+    </style>
+</head>
+<body>
+    <p>Ми вивчаємо роботу з зображеннями</p>
+    <div id="d1"></div>
+    <div id="d2"></div>
+    <img id="img1" src="images/mountain2.jpg">
+    <img id="img2" src="images/mountain1.jpg">
+</body>
+</html>
